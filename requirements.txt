@@ -1,0 +1,6 @@
+pandas
+python-dotenv
+python-telegram-bot
+pytest
+pytest-cov
+openpyxl
